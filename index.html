@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="hu">
+<head>
+	<meta charset="UTF-8">
+	<title>Webáruház</title>
+	<link rel="stylesheet" href="stilus.css">
+</head>
+<body>
+	<div ID="kinalat">
+		<table id="termektabla">
+			<tr>
+				<th>Termék megnevezése</th>
+				<th>Termék képe</th>
+			</tr>
+			<tr class="termekek">
+				<td onclick="kivalaszt(0)">Kingston HyperX Predator 16GB (4x4GB) DDR4 3200MHz HX432C16PB3K4/16</td>
+				<td onmouseover="nagyitKep('ram.jpg')" onmouseout="visszaKep()"><img src="ram.jpg" class="kiskep"></td>
+			</tr>
+			<tr class="termekek" onclick="kivalaszt(1)" onmouseover="nagyitKep('monitor.jpg')" onmouseout="visszaKep()">
+				<td>LG 27MP59G-P Monitor</td>
+				<td><img src="monitor.jpg" class="kiskep"></td>
+			</tr>
+			<tr class="termekek" onclick="kivalaszt(2)" onmouseover="nagyitKep('hdd.jpg')" onmouseout="visszaKep()">
+				<td>Western Digital Red 3.5" 2TB 5400rpm 64MB SATA3 WD20EFRX</td>
+				<td><img src="hdd.jpg" class="kiskep"></td>
+			</tr>
+			<tr class="termekek" onclick="kivalaszt(3)" onmouseover="nagyitKep('tap.jpg')" onmouseout="visszaKep()">
+				<td>Chieftec Smart 500W (GPS-500A8)</td>
+				<td><img src="tap.jpg" class="kiskep"></td>
+			</tr>
+		</table>	
+	</div>
+	<div ID="kep">
+		<img ID="nagykep" src="ures.jpg">
+	</div>
+	<div ID="kosar">
+		<h2>Kosár tartalma:</h2>
+	</div>
+	<script src="kod.js" defer></script>
+</body>
+</html>
